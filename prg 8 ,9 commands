@@ -1,0 +1,19 @@
+curl.exe -v --http1.1 http://gaia.cs.umass.edu/wireshark-labs/HTTP-wireshark-file1.html
+
+
+
+
+
+
+curl.exe -v --http1.1 http://neverssl.com
+
+
+
+
+
+
+///////////////dns
+
+
+
+nslookup google.com
